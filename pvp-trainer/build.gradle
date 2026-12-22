@@ -22,3 +22,4 @@ tasks.register('scoringTest', JavaExec) {
     mainClass = 'dev.pvptrainer.ScoringTest'
 }
 check.dependsOn 'scoringTest'
+tasks.named('test') { failOnNoDiscoveredTests = false }

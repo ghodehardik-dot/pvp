@@ -130,7 +130,7 @@ public final class Bot extends ServerPlayer {
         private final Bot bot;
 
         Listener(Bot bot) {
-            super(bot.level().getServer(), new Connection(PacketFlow.CLIENTBOUND) {}, bot,
+                 super(bot.level().getServer(), new net.minecraft.network.Connection(PacketFlow.CLIENTBOUND) {}, bot,
                     CommonListenerCookie.createInitial(bot.getGameProfile(), false));
             this.bot = bot;
         }

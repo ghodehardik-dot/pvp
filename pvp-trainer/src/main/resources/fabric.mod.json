@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "pvptrainer",
+  "version": "${version}",
+  "name": "PvP Trainer",
+  "description": "Singleplayer PvP drills, bots and feedback.",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["dev.pvptrainer.PvpTrainer"],
+    "client": ["dev.pvptrainer.TrainerClient"]
+  },
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}

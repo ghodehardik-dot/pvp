@@ -1,0 +1,42 @@
+{
+  "dummy": {
+    "reactionTicks": 20,
+    "aimErrorDeg": 0,
+    "cps": 0,
+    "minCharge": 1.0,
+    "strafe": false,
+    "moves": false,
+    "shieldChance": 0.0,
+    "heals": false
+  },
+  "easy": {
+    "reactionTicks": 10,
+    "aimErrorDeg": 8,
+    "cps": 2,
+    "minCharge": 1.0,
+    "strafe": false,
+    "moves": true,
+    "shieldChance": 0.1,
+    "heals": false
+  },
+  "medium": {
+    "reactionTicks": 6,
+    "aimErrorDeg": 4,
+    "cps": 5,
+    "minCharge": 0.95,
+    "strafe": true,
+    "moves": true,
+    "shieldChance": 0.3,
+    "heals": true
+  },
+  "hard": {
+    "reactionTicks": 3,
+    "aimErrorDeg": 1.5,
+    "cps": 12,
+    "minCharge": 0.95,
+    "strafe": true,
+    "moves": true,
+    "shieldChance": 0.5,
+    "heals": true
+  }
+}

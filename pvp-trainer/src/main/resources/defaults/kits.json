@@ -1,0 +1,72 @@
+{
+  "sword": [
+    "hotbar.0 with diamond_sword",
+    "hotbar.1 with golden_apple 8",
+    "armor.head with diamond_helmet",
+    "armor.chest with diamond_chestplate",
+    "armor.legs with diamond_leggings",
+    "armor.feet with diamond_boots"
+  ],
+  "axe": [
+    "hotbar.0 with diamond_axe",
+    "hotbar.1 with diamond_sword",
+    "weapon.offhand with shield",
+    "armor.head with diamond_helmet",
+    "armor.chest with diamond_chestplate",
+    "armor.legs with diamond_leggings",
+    "armor.feet with diamond_boots"
+  ],
+  "mace": [
+    "hotbar.0 with mace",
+    "hotbar.1 with wind_charge 64",
+    "armor.head with diamond_helmet",
+    "armor.chest with diamond_chestplate",
+    "armor.legs with diamond_leggings",
+    "armor.feet with diamond_boots"
+  ],
+  "mace_full": [
+    "hotbar.0 with mace[enchantments={\"minecraft:density\":5}]",
+    "hotbar.1 with wind_charge 64",
+    "hotbar.2 with mace[enchantments={\"minecraft:breach\":4}]",
+    "hotbar.3 with mace[enchantments={\"minecraft:wind_burst\":1}]",
+    "armor.head with diamond_helmet",
+    "armor.chest with diamond_chestplate",
+    "armor.legs with diamond_leggings",
+    "armor.feet with diamond_boots"
+  ],
+  "elytra": [
+    "hotbar.0 with mace",
+    "hotbar.1 with wind_charge 64",
+    "hotbar.2 with firework_rocket 64",
+    "armor.chest with elytra",
+    "armor.head with diamond_helmet",
+    "armor.feet with diamond_boots"
+  ],
+  "spear": [
+    "hotbar.0 with diamond_spear",
+    "hotbar.1 with cooked_beef 32",
+    "armor.head with diamond_helmet",
+    "armor.chest with diamond_chestplate",
+    "armor.legs with diamond_leggings",
+    "armor.feet with diamond_boots"
+  ],
+  "lunge": [
+    "hotbar.0 with diamond_spear[enchantments={\"minecraft:lunge\":3}]",
+    "hotbar.1 with cooked_beef 32",
+    "armor.head with diamond_helmet",
+    "armor.chest with diamond_chestplate",
+    "armor.legs with diamond_leggings",
+    "armor.feet with diamond_boots"
+  ],
+  "cart": [
+    "hotbar.0 with rail 64",
+    "hotbar.1 with tnt_minecart 64",
+    "hotbar.2 with flint_and_steel",
+    "hotbar.3 with bow[enchantments={\"minecraft:flame\":1,\"minecraft:infinity\":1}]",
+    "hotbar.4 with arrow 64",
+    "armor.head with diamond_helmet",
+    "armor.chest with diamond_chestplate",
+    "armor.legs with diamond_leggings",
+    "armor.feet with diamond_boots"
+  ]
+}
